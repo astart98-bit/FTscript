@@ -1,0 +1,6 @@
+{"manifest_version": 3,
+  "name": "FTscript Downloader",
+  "version": "1.0.0",
+
+  "content_scripts": [{"matches": ["https://faptap.net/*"], "js": ["FTscript.js"]}]
+}
